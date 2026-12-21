@@ -4,7 +4,7 @@ App web de estudos para os concursos da **Polícia Rodoviária Federal (lotaçã
 
 ## Funcionalidades
 
-- **Seção de Estudo** — teoria resumida das 17 matérias dos dois editais, com pontos-chave e pegadinhas de banca. Ao abrir um assunto, um **timer de 10 minutos** começa a contar; quando zera, dispara automaticamente um **mini-quiz de 5 questões** daquele assunto (também dá para iniciar manualmente).
+- **Seção de Estudo** — teoria resumida das 17 matérias dos dois editais, com pontos-chave e pegadinhas de banca. Sem temporizador: quem estuda lê no seu ritmo e inicia o **mini-quiz de fixação de 5 questões** daquele assunto quando estiver pronto.
 - **Seção de Provas** — **150 questões PC-AM** em múltipla escolha A–E (estilo FGV) e **150 itens PRF** em certo/errado (estilo Cebraspe, nota = acertos − erros), todos com **gabarito comentado**. Modos treino (gabarito na hora) e simulado (gabarito no fim), filtro por matéria e revisão dos erros.
 - **Cronograma de 2h/dia** — semana modelo 50 + 50 + 20 min (domingo: simulado + revisão + planejamento), ciclo de 12 semanas e blocos marcáveis que abrem direto a teoria.
 - **Progresso** — desempenho por matéria, histórico de sessões, erros para revisar e questões favoritas. Salvo no navegador via `localStorage`, com **exportar/importar em JSON** para backup ou troca de aparelho.
@@ -29,7 +29,6 @@ src/
   application/              Casos de uso
     exam-service.js         Monta treinos/simulados/mini-quizzes e fecha sessões
     progress-service.js     Mantém o progresso e persiste toda alteração
-    study-timer.js          Timer de 10 minutos do estudo
   infrastructure/           Bordas com o mundo externo
     progress-repository.js  Persistência em localStorage (com fallback em memória)
     file-transfer.js        Download/leitura de arquivos (export/import JSON)
@@ -73,7 +72,7 @@ Ou, sem npm: `python3 -m http.server 5173` na raiz do projeto.
 npm test
 ```
 
-Usa o test runner nativo do Node (`node --test`, Node ≥ 18), sem dependências. Cobre a pontuação Cebraspe/FGV, a integridade do banco (150 + 150 questões, 17 módulos, cronograma de 2h/dia), progresso, sessões e o timer de estudo.
+Usa o test runner nativo do Node (`node --test`, Node ≥ 18), sem dependências. Cobre a pontuação Cebraspe/FGV, a integridade do banco (150 + 150 questões, 17 módulos, cronograma de 2h/dia), progresso e sessões.
 
 ## Publicar na Vercel
 

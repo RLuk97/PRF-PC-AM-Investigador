@@ -31,8 +31,8 @@ export function renderHome(ctx) {
     </div>
     <div class="grid duas">
       <div class="card"><h3>📚 Seção de Estudo</h3><p>${data.studyModules.length}
-        matérias com teoria resumida, pontos-chave e pegadinhas de banca. Ao abrir um assunto,
-        o timer de <strong>10 minutos</strong> começa — quando zera, dispara um mini-quiz de 5 questões do que você estudou.</p>
+        matérias com teoria resumida, pontos-chave e pegadinhas de banca. Estude no seu ritmo,
+        sem temporizador, e inicie o mini-quiz de fixação de 5 questões quando estiver pronto.</p>
         <div class="linha-botoes"><button class="btn" data-acao="ir-estudo">Começar a estudar</button></div></div>
       <div class="card"><h3>📝 Seção de Provas</h3><p><strong>150 questões PC-AM</strong> em múltipla escolha A–E (estilo FGV) e
         <strong>150 itens PRF</strong> em certo/errado (estilo Cebraspe, nota = acertos − erros), todos com gabarito comentado.</p>

@@ -106,11 +106,9 @@ code{background:var(--chip);border-radius:6px;padding:1px 6px;font-size:13px}
 .pegadinhas h4{margin:0 0 8px;color:var(--err);font-size:15px}
 .pegadinhas li{line-height:1.55;font-size:14.5px;margin-bottom:6px}
 .pegadinhas ul{margin:0;padding-left:18px}
-/* timer */
-.timer-card{background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;border:0}
-.timer-flex{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
-.relogio{font-size:52px;font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:1px;color:var(--amber);line-height:1}
-.timer-card p{margin:4px 0 0;color:#c9d9ec;font-size:14px;max-width:420px}
+/* fixação */
+.fixacao-card{background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;border:0}
+.fixacao-card p{margin:4px 0 12px;color:#c9d9ec;font-size:14px;max-width:520px}
 .barra{height:10px;background:rgba(255,255,255,.18);border-radius:99px;overflow:hidden;margin-top:16px}
 .barra i{display:block;height:100%;background:var(--amber);border-radius:99px;transition:width 1s linear}
 .barra.clara{background:var(--chip)}
